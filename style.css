@@ -1,0 +1,15 @@
+:root{--paper:#F9F5EA;--ink:#34281A;--mid:#6b4f2c;--gold:#926614;--line:#d9b566}
+@media (prefers-color-scheme:dark){:root{--paper:#152032;--ink:#ECE7D9;--mid:#C4C0B4;--gold:#D8AE58;--line:#6f5f3c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.9 "Geeza Pro","Noto Naskh Arabic","Segoe UI",Tahoma,sans-serif}
+main{max-width:640px;margin:0 auto;padding:48px 20px 64px}
+h1{font-size:32px;line-height:1.4;margin:0;text-align:center}
+.sub{text-align:center;color:var(--mid);margin:4px 0 0}
+.rule{display:flex;align-items:center;gap:12px;margin:24px 0 8px;color:var(--gold)}
+.rule::before,.rule::after{content:"";flex:1;height:1px;background:var(--line)}
+h2{font-size:21px;color:var(--gold);margin:32px 0 4px}
+p{margin:0 0 12px}
+a{color:var(--gold)}
+dt{font-weight:700;margin-top:16px}
+dd{margin:0}
+section[lang=en]{border-top:1px solid var(--line);margin-top:48px;padding-top:16px;font:16px/1.7 system-ui,sans-serif;color:var(--mid)}
